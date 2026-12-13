@@ -1,0 +1,13 @@
+[project]
+name = "icsee-ubuntu"
+version = "0.1.0"
+description = "Cliente Ubuntu nativo para câmeras iCSee/XMEye"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+icsee-ubuntu = "icsee_ubuntu.app:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
