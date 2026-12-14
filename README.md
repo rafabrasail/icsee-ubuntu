@@ -9,6 +9,15 @@ cd /home/rosenberg/Desktop/icsee-ubuntu
 ./run.sh
 ```
 
+Para abrir somente o visualizador, sem detector ou processamento em segundo plano:
+
+```bash
+cd /home/rosenberg/Desktop/icsee-ubuntu
+./run-viewer.sh
+```
+
+Esse modo usa RTSP TCP, limita o `ffplay` a dois threads, desativa o áudio e exibe a imagem em 1280 px. Ele é a opção recomendada para deixar a câmera aberta com baixo impacto; feche a janela ou pressione `q` para encerrar.
+
 O destino da câmera fica em `.env`:
 
 ```env
